@@ -1,0 +1,28 @@
+name: ai_vision_onnx
+description: AI object detection with ONNX
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  camera: ^0.10.6
+  flutter_tts: ^4.2.5
+  image: ^4.8.0
+  onnxruntime: ^1.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/labels.txt
+    - assets/models/yolov8n.onnx
